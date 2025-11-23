@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "750076018656",
+    "project_id": "ayamgepuk-d9309",
+    "storage_bucket": "ayamgepuk-d9309.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:750076018656:android:da8a8fecf72a9b13b3b585",
+        "android_client_info": {
+          "package_name": "com.ayam_gepuk_food"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBv_X6mF5vaVPCBzvU-JF7gpckdHEb8nRU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

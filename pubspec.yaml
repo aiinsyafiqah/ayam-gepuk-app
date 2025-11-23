@@ -1,0 +1,88 @@
+name: ayam_gepuk_food
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.6.5
+  provider: ^6.1.5
+  intl: ^0.20.2
+  flutter_time_picker_spinner: ^2.0.0
+
+  #firebase 
+  firebase_core: ^3.15.1
+  firebase_auth: ^5.6.2
+  cloud_firestore: ^5.6.11
+  shared_preferences: ^2.5.3
+
+
+  #theme
+  liquid_swipe: ^3.1.0
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  smooth_page_indicator: ^1.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  flutter_launcher_icons: ^0.14.4
+
+  flutter_lints: ^5.0.0
+
+flutter_icons:
+  android : true
+  image_path: "assets/logos/logo_gepuk.png"
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  uses-material-design: true
+  assets:
+    - assets/images/welcomescreen/cili_jatuh.png
+    - assets/images/welcomescreen/cili_berapi.png
+    - assets/images/welcomescreen/orang_duduk.png
+    - assets/logos/logo_gepuk.png
+    - assets/images/forgot.png
+
+    #menu 
+    - assets/images/menu/pakGembus_special.png
+    - assets/images/menu/combo_A.png
+    - assets/images/menu/combo_B.png
+    - assets/images/menu/gepuk_3nasi.png
+    - assets/logos/reservation.png
+    - assets/logos/pickup.png
+    - assets/images/menu/ayam_bumbu_crispy.png
+    - assets/images/menu/ayam_bumbu_ori.png
+    - assets/images/menu/nasi.png
+
+    #air 
+    - assets/images/menu/honeydew.png
+    - assets/images/menu/greenvanjava.png
+    - assets/images/menu/icelemontea.png
+    - assets/images/menu/orangefizz.png
+
+
+    
+
